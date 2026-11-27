@@ -1,0 +1,334 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Arush Shinde",
+      "role": "freelancer",
+      "email": "arush@gigescrow.in",
+      "title": "Frontend Developer",
+      "avatar": "AS",
+      "wallet": { "available": 24200, "lifetimeEarnings": 184500 }
+    },
+    {
+      "id": "u2",
+      "name": "Priya Mehta",
+      "role": "client",
+      "email": "priya@fintechlabs.io",
+      "title": "Product Lead, FinTechLabs",
+      "avatar": "PM",
+      "wallet": { "balance": 85000, "spentTotal": 142000 }
+    },
+    {
+      "id": "u3",
+      "name": "Rohan Kulkarni",
+      "role": "client",
+      "email": "rohan@hypergrowth.co",
+      "title": "Founder, HyperGrowth Retail",
+      "avatar": "RK",
+      "wallet": { "balance": 42000, "spentTotal": 95000 }
+    },
+    {
+      "id": "u4",
+      "name": "Neha Joshi",
+      "role": "freelancer",
+      "email": "neha@designstudio.in",
+      "title": "UI/UX Designer",
+      "avatar": "NJ",
+      "wallet": { "available": 18000, "lifetimeEarnings": 128000 }
+    },
+    {
+      "id": "u5",
+      "name": "Suhana Jamdar",
+      "role": "arbitrator",
+      "email": "arbitration@gigescrow.in",
+      "title": "Senior Escrow Arbitrator",
+      "avatar": "SJ",
+      "casesResolved": 142
+    }
+  ],
+  "contracts": [
+    {
+      "id": "CTR-101",
+      "title": "NeoBank Customer Web Portal",
+      "description": "Responsive web portal for business banking customers with balance overview, KYC upload, and payment gateway setup.",
+      "clientId": "u2",
+      "freelancerId": "u1",
+      "status": "active",
+      "createdAt": "2026-11-01"
+    },
+    {
+      "id": "CTR-102",
+      "title": "HyperGrowth Storefront Redesign",
+      "description": "Mobile-first e-commerce storefront improvements, Safari responsive fixes, and admin analytics dashboard.",
+      "clientId": "u3",
+      "freelancerId": "u4",
+      "status": "disputed",
+      "createdAt": "2026-10-20"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "m1",
+      "contractId": "CTR-101",
+      "title": "Design System & Responsive Homepage",
+      "description": "12-column responsive layout, hero section, pricing calculator, and mobile navigation drawer.",
+      "amount": 5000,
+      "fee": 150,
+      "clientId": "u2",
+      "freelancerId": "u1",
+      "status": "funded",
+      "createdAt": "2026-11-01",
+      "dueDate": "2026-11-28",
+      "escrowVaultId": "VLT-8812",
+      "revisionNote": "",
+      "deliverables": null,
+      "dispute": null,
+      "resolution": null,
+      "history": [
+        { "time": "01 Nov 2026, 10:00 AM", "action": "Milestone Created", "actor": "Priya Mehta", "note": "Agreed budget ₹5,000." },
+        { "time": "02 Nov 2026, 11:20 AM", "action": "Escrow Funded", "actor": "Priya Mehta", "note": "₹5,000 locked in Vault VLT-8812 via NetBanking." }
+      ]
+    },
+    {
+      "id": "m2",
+      "contractId": "CTR-101",
+      "title": "Customer Auth & KYC Upload Flow",
+      "description": "Client-side session handlers, OTP input, document upload dropzone with preview, and form validation.",
+      "amount": 8000,
+      "fee": 240,
+      "clientId": "u2",
+      "freelancerId": "u1",
+      "status": "submitted",
+      "createdAt": "2026-11-02",
+      "dueDate": "2026-11-24",
+      "escrowVaultId": "VLT-8813",
+      "revisionNote": "",
+      "deliverables": {
+        "summary": "Completed auth flows, OTP verification mask, and KYC document dropzone with file size/type checks.",
+        "previewUrl": "https://neobank-staging.example.com/auth",
+        "repoUrl": "https://github.com/fintechlabs/portal/pull/18",
+        "submittedAt": "15 Nov 2026, 04:30 PM",
+        "files": [
+          { "name": "kyc-auth-module.zip", "size": "3.8 MB" },
+          { "name": "accessibility-report.pdf", "size": "1.2 MB" }
+        ]
+      },
+      "dispute": null,
+      "resolution": null,
+      "history": [
+        { "time": "02 Nov 2026, 10:15 AM", "action": "Milestone Created", "actor": "Priya Mehta", "note": "Budget ₹8,000." },
+        { "time": "03 Nov 2026, 09:45 AM", "action": "Escrow Funded", "actor": "Priya Mehta", "note": "₹8,000 locked in Vault VLT-8813." },
+        { "time": "15 Nov 2026, 04:30 PM", "action": "Deliverable Submitted", "actor": "Arush Shinde", "note": "Submitted staging build and PR #18 for review." }
+      ]
+    },
+    {
+      "id": "m3",
+      "contractId": "CTR-102",
+      "title": "Mobile Responsive Fixes & Safari Viewport",
+      "description": "Fix navigation collapse glitches on iPhone SE / Safari and resolve cart drawer z-index conflicts.",
+      "amount": 3500,
+      "fee": 105,
+      "clientId": "u3",
+      "freelancerId": "u4",
+      "status": "disputed",
+      "createdAt": "2026-11-03",
+      "dueDate": "2026-11-12",
+      "escrowVaultId": "VLT-8814",
+      "revisionNote": "",
+      "deliverables": {
+        "summary": "Updated navbar media queries and cart drawer z-index stacking.",
+        "previewUrl": "https://store-preview.example.com",
+        "repoUrl": "https://github.com/hypergrowth/storefront/pull/47",
+        "submittedAt": "08 Nov 2026, 06:10 PM",
+        "files": [
+          { "name": "responsive-fixes.diff", "size": "42 KB" }
+        ]
+      },
+      "dispute": {
+        "caseId": "CASE-2026-0042",
+        "raisedAt": "09 Nov 2026, 11:30 AM",
+        "category": "Deliverable Quality",
+        "clientClaim": "The mobile navigation still clips on physical iPhone SE (375px) on iOS Safari. Only tested in desktop DevTools emulation.",
+        "freelancerResponse": "Pending response from contractor.",
+        "freelancerResponded": false,
+        "arbitratorId": "u5"
+      },
+      "resolution": null,
+      "history": [
+        { "time": "03 Nov 2026, 02:00 PM", "action": "Milestone Created", "actor": "Rohan Kulkarni", "note": "Budget ₹3,500." },
+        { "time": "04 Nov 2026, 02:15 PM", "action": "Escrow Funded", "actor": "Rohan Kulkarni", "note": "₹3,500 locked in Vault VLT-8814." },
+        { "time": "08 Nov 2026, 06:10 PM", "action": "Deliverable Submitted", "actor": "Neha Joshi", "note": "Submitted patch PR #47." },
+        { "time": "09 Nov 2026, 11:30 AM", "action": "Dispute Raised", "actor": "Rohan Kulkarni", "note": "Opened Case CASE-2026-0042. Funds frozen for arbitration." }
+      ]
+    },
+    {
+      "id": "m4",
+      "contractId": "CTR-101",
+      "title": "SEO Metadata & Sitemap Setup",
+      "description": "Structured schema markup, OpenGraph tags, robots.txt, and sitemap.xml generation.",
+      "amount": 4200,
+      "fee": 126,
+      "clientId": "u2",
+      "freelancerId": "u1",
+      "status": "released",
+      "createdAt": "2026-10-25",
+      "dueDate": "2026-11-05",
+      "escrowVaultId": "VLT-8809",
+      "revisionNote": "",
+      "deliverables": {
+        "summary": "Added JSON-LD schema, OpenGraph cards, and verified sitemap indexing.",
+        "previewUrl": "https://fintechlabs.io",
+        "repoUrl": "https://github.com/fintechlabs/portal/pull/11",
+        "submittedAt": "03 Nov 2026, 01:15 PM",
+        "files": [
+          { "name": "seo-audit-report.pdf", "size": "1.4 MB" }
+        ]
+      },
+      "dispute": null,
+      "resolution": {
+        "type": "approved",
+        "resolvedAt": "04 Nov 2026, 03:00 PM",
+        "resolvedBy": "Priya Mehta",
+        "freelancerPayout": 4200,
+        "clientRefund": 0,
+        "transactionId": "TXN-884210",
+        "invoiceNumber": "INV-2026-0812",
+        "notes": "Verified and approved. Full payment released."
+      },
+      "history": [
+        { "time": "25 Oct 2026, 10:00 AM", "action": "Milestone Created", "actor": "Priya Mehta", "note": "Budget ₹4,200." },
+        { "time": "26 Oct 2026, 10:00 AM", "action": "Escrow Funded", "actor": "Priya Mehta", "note": "₹4,200 locked in Vault VLT-8809." },
+        { "time": "03 Nov 2026, 01:15 PM", "action": "Deliverable Submitted", "actor": "Arush Shinde", "note": "Submitted PR #11." },
+        { "time": "04 Nov 2026, 03:00 PM", "action": "Approved & Released", "actor": "Priya Mehta", "note": "₹4,200 released to Arush Shinde. Invoice INV-2026-0812 issued." }
+      ]
+    },
+    {
+      "id": "m5",
+      "contractId": "CTR-101",
+      "title": "Payment Checkout Integration",
+      "description": "Sandbox payment modal with UPI/Card options, status callbacks, and error state handling.",
+      "amount": 6000,
+      "fee": 180,
+      "clientId": "u2",
+      "freelancerId": "u1",
+      "status": "pending",
+      "createdAt": "2026-11-10",
+      "dueDate": "2026-11-30",
+      "escrowVaultId": null,
+      "revisionNote": "",
+      "deliverables": null,
+      "dispute": null,
+      "resolution": null,
+      "history": [
+        { "time": "10 Nov 2026, 11:00 AM", "action": "Milestone Created", "actor": "Priya Mehta", "note": "Awaiting client escrow deposit." }
+      ]
+    },
+    {
+      "id": "m6",
+      "contractId": "CTR-102",
+      "title": "Admin Analytics & CSV Export",
+      "description": "Order analytics charts, filterable table with pagination, and UTF-8 CSV download.",
+      "amount": 7500,
+      "fee": 225,
+      "clientId": "u3",
+      "freelancerId": "u4",
+      "status": "released",
+      "createdAt": "2026-10-22",
+      "dueDate": "2026-11-05",
+      "escrowVaultId": "VLT-8805",
+      "revisionNote": "",
+      "deliverables": {
+        "summary": "Delivered analytics module with pagination and UTF-8 CSV export.",
+        "previewUrl": "https://analytics-preview.example.com",
+        "repoUrl": "https://github.com/hypergrowth/storefront/pull/39",
+        "submittedAt": "02 Nov 2026, 04:00 PM",
+        "files": [
+          { "name": "analytics-module.zip", "size": "820 KB" }
+        ]
+      },
+      "dispute": {
+        "caseId": "CASE-2026-0038",
+        "raisedAt": "04 Nov 2026, 10:00 AM",
+        "category": "Scope Mismatch",
+        "clientClaim": "Initial build lacked table pagination and had Excel CSV encoding glitches.",
+        "freelancerResponse": "Pagination and UTF-8 BOM fix were pushed in follow-up commit #b49e2 within 12 hours.",
+        "freelancerResponded": true,
+        "arbitratorId": "u5"
+      },
+      "resolution": {
+        "type": "arbitration_freelancer",
+        "resolvedAt": "06 Nov 2026, 05:30 PM",
+        "resolvedBy": "Suhana Jamdar",
+        "freelancerPayout": 7500,
+        "clientRefund": 0,
+        "transactionId": "TXN-883901",
+        "invoiceNumber": "INV-2026-0799",
+        "notes": "Verified commit #b49e2 resolved pagination and CSV encoding. Full ₹7,500 released to Neha Joshi."
+      },
+      "history": [
+        { "time": "22 Oct 2026, 09:30 AM", "action": "Milestone Created", "actor": "Rohan Kulkarni", "note": "Budget ₹7,500." },
+        { "time": "23 Oct 2026, 11:00 AM", "action": "Escrow Funded", "actor": "Rohan Kulkarni", "note": "₹7,500 locked in Vault VLT-8805." },
+        { "time": "02 Nov 2026, 04:00 PM", "action": "Deliverable Submitted", "actor": "Neha Joshi", "note": "Submitted PR #39." },
+        { "time": "04 Nov 2026, 10:00 AM", "action": "Dispute Raised", "actor": "Rohan Kulkarni", "note": "Case CASE-2026-0038 opened." },
+        { "time": "06 Nov 2026, 05:30 PM", "action": "Arbitration Resolved", "actor": "Suhana Jamdar", "note": "Awarded ₹7,500 to Neha Joshi after verifying remediation commit." }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN-883901",
+      "date": "2026-11-06 17:30",
+      "type": "ARBITRATION_PAYOUT",
+      "milestoneId": "m6",
+      "milestoneTitle": "Admin Analytics & CSV Export",
+      "amount": 7500,
+      "from": "Vault VLT-8805",
+      "to": "Neha Joshi",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "TXN-884210",
+      "date": "2026-11-04 15:00",
+      "type": "ESCROW_RELEASE",
+      "milestoneId": "m4",
+      "milestoneTitle": "SEO Metadata & Sitemap Setup",
+      "amount": 4200,
+      "from": "Vault VLT-8809",
+      "to": "Arush Shinde",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "TXN-881400",
+      "date": "2026-11-04 14:15",
+      "type": "DISPUTE_HOLD",
+      "milestoneId": "m3",
+      "milestoneTitle": "Mobile Responsive Fixes & Safari Viewport",
+      "amount": 3500,
+      "from": "Vault VLT-8814",
+      "to": "Escrow Hold",
+      "status": "FROZEN"
+    },
+    {
+      "id": "TXN-881300",
+      "date": "2026-11-03 09:45",
+      "type": "ESCROW_DEPOSIT",
+      "milestoneId": "m2",
+      "milestoneTitle": "Customer Auth & KYC Upload Flow",
+      "amount": 8000,
+      "from": "Priya Mehta",
+      "to": "Vault VLT-8813",
+      "status": "LOCKED"
+    },
+    {
+      "id": "TXN-881200",
+      "date": "2026-11-02 11:20",
+      "type": "ESCROW_DEPOSIT",
+      "milestoneId": "m1",
+      "milestoneTitle": "Design System & Responsive Homepage",
+      "amount": 5000,
+      "from": "Priya Mehta",
+      "to": "Vault VLT-8812",
+      "status": "LOCKED"
+    }
+  ]
+}

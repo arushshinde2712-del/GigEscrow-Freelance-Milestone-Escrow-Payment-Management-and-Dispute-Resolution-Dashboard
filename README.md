@@ -1,32 +1,36 @@
-# GigEscrow — Freelance Milestone Escrow Payment Management & Dispute Resolution Dashboard
+# GigEscrow
 
-**GigEscrow** is a responsive web dashboard designed to simplify milestone-based freelance payments and provide a transparent, structured workflow for resolving disputes between clients and freelancers.
-
----
+A responsive web dashboard for freelance milestone escrow payment management and dispute resolution.
 
 ## Overview
 
-Freelancers often risk completing work without guaranteed payment, while clients risk paying upfront without assured delivery. **GigEscrow** solves this trust gap with a single, role-aware dashboard where milestone funds are held in escrow until work is reviewed and approved—backed by a neutral **Arbitrator** view when disagreements arise.
+GigEscrow lets clients lock milestone payments in escrow, lets freelancers submit deliverables for review, and provides a neutral arbitrator workflow when disputes arise. All data is persisted locally in the browser (`localStorage`) using a pre-loaded sample dataset (`data/sample.json`), so all three user roles can be tested without setting up a backend server.
 
----
+## Roles
 
-## Key Features
+- **Client**: Creates contracts and milestones, adds wallet funds, funds milestones into escrow, reviews submitted work, approves payouts, requests revisions, or raises disputes.
+- **Freelancer**: Tracks escrow-secured milestones, submits work summaries with preview/repo links and attachments, responds to disputes, and withdraws available earnings.
+- **Arbitrator**: Reviews disputed milestones along with both sides' statements and settles funds (100% release, 100% refund, or custom split).
 
-### 1. Three-Role Workflow (Single Dashboard, Role-Based Views)
-* **Client:**
-  * Fund individual project milestones into escrow.
-  * Review submitted deliverables from the freelancer.
-  * Approve completed milestones to release escrowed funds, or raise a dispute if requirements are not met.
-* **Freelancer:**
-  * Track funded, pending, submitted, approved, and disputed milestones in real time.
-  * Submit completed milestone deliverables with notes/links for client review.
-* **Arbitrator:**
-  * Dedicated dispute resolution view for reviewing contested milestones.
-  * Inspect submission details and dispute context to issue a final binding payout decision.
+## Features
 
-### 2. Built-In Role Permission Checks
-* Strict frontend role validation prevents unauthorized actions (e.g., freelancers cannot approve their own milestone payouts, and clients cannot resolve their own disputes).
+- Role-based access guards across UI actions and handlers
+- Milestone lifecycle: `pending -> funded -> submitted -> released` (with `revision_requested` and `disputed` branches)
+- Table and Kanban board views with search, status filtering, and sorting
+- Wallet balance tracking and transaction ledger
+- Printable invoices and escrow service agreements
+- CSV and JSON data export, plus sample data reset
 
-### 3. Dashboard Utilities & State Management
-* **KPI Summary Cards:** Instant visibility into total escrowed funds, released payouts, active milestones, and open disputes.
-* **Search & Status Filtering:** Quickly filter milestones by status (`Pending
+## Stack
+
+- HTML5, CSS3, Vanilla JavaScript
+- Bootstrap 5.3 + Bootstrap Icons
+- Browser `localStorage` + `data/sample.json`
+
+## Running Locally
+
+Open `index.html` directly or serve the folder with any static HTTP server:
+
+```bash
+python3 -m http.server 8080
+```
